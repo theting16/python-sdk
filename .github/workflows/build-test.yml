@@ -15,6 +15,9 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   build_test:
     name: Build on Python ${{ matrix.python-version }} using ${{ matrix.os }}
